@@ -98,5 +98,6 @@ Examples include:
 
 - Review the [Features Overview](features/)
 - Browse the individual feature pages relevant to your workflow
+- Check the [FAQ](faq.html) for answers to common questions
 - Visit [Report a Bug](report-a-bug.html) if you encounter an issue
 - Visit [Feature Requests](feature-requests.html) if you want to suggest an enhancement

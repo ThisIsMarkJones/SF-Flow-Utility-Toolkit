@@ -14,7 +14,7 @@ Available on [Chrome](https://chromewebstore.google.com/detail/sf-flow-utility-t
 
 ## Quick links
 
-[What's New](whats-new.html) [Getting Started](getting-started.html) [Features Overview](features/) [Report a Bug](report-a-bug.html) [Feature Requests](feature-requests.html) [Privacy Policy](privacy-policy.html)
+[What's New](whats-new.html) [Getting Started](getting-started.html) [Features Overview](features/) [FAQ](faq.html) [Report a Bug](report-a-bug.html) [Feature Requests](feature-requests.html) [Privacy Policy](privacy-policy.html)
 
 ## Featured capabilities
 
@@ -66,6 +66,7 @@ Generate standardised API names for Flow elements and resources using configurab
 
 Need help or want to suggest an improvement?
 
+- [FAQ](faq.html)
 - [Report a Bug](report-a-bug.html)
 - [Feature Requests](feature-requests.html)
 - [Privacy Policy](privacy-policy.html)

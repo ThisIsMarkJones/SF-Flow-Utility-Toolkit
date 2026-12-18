@@ -6,7 +6,7 @@ meta-description: What data SF Flow Utility Toolkit accesses, stores, and transm
 
 # Privacy Policy
 
-**Last updated:** September 2026
+**Last updated:** December 2026
 
 SF Flow Utility Toolkit ("the extension") is a browser extension for Google Chrome, Microsoft Edge, and Mozilla Firefox that provides productivity, analysis, and documentation tools for use within Salesforce Flow Builder and related Salesforce automation pages.
 
@@ -108,6 +108,8 @@ The extension does not transmit Salesforce data, exported files, or imported fil
 
 The extension does not use third-party analytics, advertising, tracking, or data brokerage services.
 
+The AI Assistant does not connect to any AI service or provider. It assembles prompt content in the browser, which the user can copy or download and then use in an AI tool of their choice. Once a user pastes that content into an AI tool, that tool's own terms apply.
+
 The extension may use bundled third-party libraries locally within the extension package where needed for feature functionality, but not as external data collection services.
 
 ## Data sharing
@@ -136,4 +138,4 @@ If this privacy policy is updated, the revised version will be published at this
 
 ## Contact
 
-If you have questions about this privacy policy, please [open an issue on the GitHub repository](https://github.com/ThisIsMarkJones/SF-Flow-Utility-Toolkit/issues).
+For answers to common questions, see the [FAQ](faq.html). If you have questions about this privacy policy, please [open an issue on the GitHub repository](https://github.com/ThisIsMarkJones/SF-Flow-Utility-Toolkit/issues).
