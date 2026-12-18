@@ -69,6 +69,7 @@ Documentation includes:
 
 - [Getting Started](https://thisismarkjones.github.io/SF-Flow-Utility-Toolkit/getting-started.html)
 - [Features Overview](https://thisismarkjones.github.io/SF-Flow-Utility-Toolkit/features/)
+- [FAQ](https://thisismarkjones.github.io/SF-Flow-Utility-Toolkit/faq.html)
 - [What's New](https://thisismarkjones.github.io/SF-Flow-Utility-Toolkit/whats-new.html)
 
 ---
